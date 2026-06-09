@@ -28,4 +28,11 @@ width: 50px;
     border: none;
     color: aliceblue;
     border-radius: 8px;
+    display: block;
+    margin: 50px auto;
+}
+
+img{
+    display: block;
+    width: 100%;
 }
